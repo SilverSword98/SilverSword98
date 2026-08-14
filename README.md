@@ -14,12 +14,12 @@
 <br/>
 
 ## 👩🏻‍💻 About Me
-I am an AI/ML Engineer with hands-on experience building end-to-end machine learning pipelines and developing data-driven solutions for real-world problems. I have a strong foundation in artificial intelligence, computer vision, and software development. 
+I am an AI/ML Engineer with hands-on experience building end-to-end machine learning pipelines, full-stack AI products, and data-driven solutions for real-world problems. I have a strong foundation in artificial intelligence, machine learning, and computer vision.
 
 - 🎓 **B.Tech in Computer Science & Engineering (AI & ML)** at VIT Bhopal University (Class of 2026).
 - 💼 Currently working as a **Project Management Intern** at RightCliq Digital Solutions, Dubai.
 - ☁️ Certified in **Microsoft Azure**, **Google Cloud (Vertex AI)**, and **IBM Watsonx**.
-- 💡 I am passionate about practical AI applications, biometric authentication, spatial analytics, and predictive modeling.
+- 💡 I am passionate about practical AI applications, applied NLP/LLMs, biometric authentication, and predictive modeling.
 
 <br/>
 
@@ -27,71 +27,78 @@ I am an AI/ML Engineer with hands-on experience building end-to-end machine lear
 
 **Languages:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Machine Learning & Deep Learning:**  
+**AI, Machine Learning & Deep Learning:**  
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-13B4FF?style=flat-square&logo=xgboost&logoColor=white)  
-*Algorithms & Architectures:* CNNs, RNNs, LSTMs, Random Forest, Gradient Boosting, K-Means, Logistic Regression
+*Concepts:* Generative AI (Gemini/LLMs), CNNs, RNNs, LSTMs, Random Forest, Gradient Boosting, NLP
 
-**Computer Vision:**  
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)  
-*Techniques & Tools:* MediaPipe, Face Recognition, Pose Detection
-
-**Data Science Tools & Frameworks:**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=python&logoColor=white)  
-*Libraries:* Folium, SHAP
-
-**Backend, Cloud & DevOps:**  
+**Full-Stack & Web Development:**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Data Science & Computer Vision:**  
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=python&logoColor=white)  
+*Tools:* MediaPipe, SHAP, Folium, Data Preprocessing
+
+**Cloud, Database & DevOps:**  
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)  
-*Concepts:* RESTful APIs, API Development
 
-**Core AI/ML Concepts:**  
-Feature Engineering, Model Evaluation, Data Preprocessing, Spatial Analytics, Credit Risk Modeling, Biometric Authentication
 <br/>
 
 ## 🚀 Featured Projects
 
-### 📸 [SnapClass: AI-Powered Biometric Attendance System](https://github.com/SilverSword98)
+### 📄 [ResumeLens: AI Resume & Job Match Analyzer](https://github.com/SilverSword98/resumelens)
+*A full-stack AI platform that analyzes resumes against job descriptions using deterministic scoring and Gemini 1.5 Flash.*
+- **AI/NLP Pipeline:** Integrated Google Gemini using strict structured JSON schemas to extract resume evidence and prevent AI hallucinations or fabricated metrics.
+- **Explainable Scoring Engine:** Built a custom deterministic algorithm that calculates readiness scores based on role alignment, structural components, and measurable impact rather than arbitrary AI sentiment.
+- **Full-Stack Engineering:** Developed a highly responsive UI with Next.js and Tailwind CSS, executing in-memory server-side document parsing (`pdf-parse`, `mammoth`) to ensure user data privacy.
+- **Tech:** `Next.js`, `TypeScript`, `Tailwind CSS`, `Google Gemini API`, `NLP`
+
+### 📸 [SnapClass: AI-Powered Biometric Attendance System](https://github.com/SilverSword98/SnapClass)
 *A full-stack multi-modal web application designed to eliminate manual roll-calls using sub-second automated biometric verification.*
 - **Computer Vision:** Built a pipeline extracting 128D facial embeddings and trained an SVC optimized for low-latency matching on small class sizes (<100 students).
 - **Audio Processing:** Processed raw audio using Voice Activity Detection (VAD) to trim dead air, generating 256D voice embeddings for cosine-similarity speaker matching.
 - **Backend:** Designed a PostgreSQL database schema to manage enrollments and log attendance with a strict >0.75 confidence threshold to prevent false positives.
 - **Tech:** `Python`, `OpenCV`, `Scikit-Learn`, `PostgreSQL`, `Flask`
 
-### 🏦 [CreditWise: Machine Learning Loan Approval System](https://github.com/SilverSword98)
+### 🏦 [CreditWise: Machine Learning Loan Approval System](https://github.com/SilverSword98/CreditWise)
 *An intelligent decision-support pipeline designed to automatically predict whether a bank should approve or reject a customer’s loan application.*
 - **Predictive Modeling:** Built a robust classification model using historical applicant and financial data.
 - **Data Engineering:** Performed extensive data preprocessing, feature engineering, and EDA on customer attributes (income, credit score, DTI ratio, savings, employment status).
 - **Impact:** Delivered a fast, scalable, and data-driven pipeline for automated loan approval recommendations.
 - **Tech:** `Python`, `XGBoost`, `Random Forest`, `Pandas`, `Seaborn`
 
-### 🗺️ [Data-Driven Women Safety Route System](https://github.com/SilverSword98)
+### 🗺️ [Data-Driven Women Safety Route System](https://github.com/SilverSword98/Women-Safety-Route-System)
 *A spatial analytics framework integrating 28 heterogeneous urban datasets for predictive safety modeling.*
 - **Spatial Analytics:** Engineered 37 spatial features using GeoPandas and BallTree algorithms for proximity and density analysis.
 - **Explainable AI:** Implemented SHAP-based feature importance analysis to identify top safety determinants like lighting and infrastructure.
 - **Deployment:** Built an interactive Folium visualization and prototype mobile application for real-time safety routing.
 - **Tech:** `Python`, `GeoPandas`, `SHAP`, `Folium`, `Machine Learning`
 
-### 🛒 [SmartCart: Customer Segmentation & Targeted Marketing Model](https://github.com/SilverSword98)
+### 🛒 [SmartCart: Customer Segmentation & Targeted Marketing Model](https://github.com/SilverSword98/SmartCart)
 *A customer clustering and behavioral analytics system for intelligent e-commerce segmentation.*
 - **Unsupervised Learning:** Developed a pipeline using K-Means Clustering to segment 2,240 e-commerce customers based on purchasing behavior and demographics.
 - **Feature Engineering:** Engineered high-value business features (Total Spend, Customer Tenure) and optimized distance-based algorithm performance using StandardScaler.
 - **Evaluation:** Achieved a Silhouette Score of 0.48 using the Elbow Method, successfully identifying 4 distinct customer personas to drive personalized marketing campaigns.
 - **Tech:** `Python`, `K-Means`, `Scikit-Learn`, `Data Analytics`
 
-### 🏛️ [DigiSahayak: AI-Powered Government Scheme Platform](https://github.com/SilverSword98)
+### 🏛️ [DigiSahayak: AI-Powered Government Scheme Platform](https://github.com/SilverSword98/DigiSahayak)
 *An AI-driven web platform developed during EY Techathon 5.0 to simplify access to government welfare schemes.*
 - **Backend Development:** Built filtering and data-processing workflows to match users with relevant schemes based on demographic and income criteria.
 - **Logic Design:** Designed scalable rule-based eligibility logic and integrated structured scheme datasets for automated recommendation generation.
@@ -113,21 +120,6 @@ Feature Engineering, Model Evaluation, Data Preprocessing, Spatial Analytics, Cr
 
 <br/>
 
-
 <div align="center">
   <i>Always open to discussing AI/ML opportunities and tech collaborations!</i>
 </div>
-<!--
-**SilverSword98/SilverSword98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
