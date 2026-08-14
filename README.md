@@ -77,7 +77,7 @@ I am an AI/ML Engineer with hands-on experience building end-to-end machine lear
 - **Backend:** Designed a PostgreSQL database schema to manage enrollments and log attendance with a strict >0.75 confidence threshold to prevent false positives.
 - **Tech:** `Python`, `OpenCV`, `Scikit-Learn`, `PostgreSQL`, `Flask`
 
-### 🏦 [CreditWise: Machine Learning Loan Approval System](https://github.com/SilverSword98/CreditWise)
+### 🏦 [CreditWise: Machine Learning Loan Approval System](https://github.com/SilverSword98/CreditWise-loan-prediction)
 *An intelligent decision-support pipeline designed to automatically predict whether a bank should approve or reject a customer’s loan application.*
 - **Predictive Modeling:** Built a robust classification model using historical applicant and financial data.
 - **Data Engineering:** Performed extensive data preprocessing, feature engineering, and EDA on customer attributes (income, credit score, DTI ratio, savings, employment status).
@@ -91,7 +91,7 @@ I am an AI/ML Engineer with hands-on experience building end-to-end machine lear
 - **Deployment:** Built an interactive Folium visualization and prototype mobile application for real-time safety routing.
 - **Tech:** `Python`, `GeoPandas`, `SHAP`, `Folium`, `Machine Learning`
 
-### 🛒 [SmartCart: Customer Segmentation & Targeted Marketing Model](https://github.com/SilverSword98/SmartCart)
+### 🛒 [SmartCart: Customer Segmentation & Targeted Marketing Model](https://github.com/SilverSword98/SmartCart-Customer-Segmentation)
 *A customer clustering and behavioral analytics system for intelligent e-commerce segmentation.*
 - **Unsupervised Learning:** Developed a pipeline using K-Means Clustering to segment 2,240 e-commerce customers based on purchasing behavior and demographics.
 - **Feature Engineering:** Engineered high-value business features (Total Spend, Customer Tenure) and optimized distance-based algorithm performance using StandardScaler.
