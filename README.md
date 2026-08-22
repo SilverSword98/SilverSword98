@@ -63,6 +63,13 @@ I am an AI/ML Engineer with hands-on experience building end-to-end machine lear
 
 ## 🚀 Featured Projects
 
+### 💬 [Abstractive Dialogue Summarizer: AI Chat Summarization API](https://github.com/SilverSword98/text-summarizer)
+*An end-to-end machine learning pipeline and web application that generates abstractive summaries of conversational data using a fine-tuned T5 Transformer.*
+- **Model Fine-Tuning & NLP:** Fine-tuned a T5-small sequence-to-sequence model on the SAMSum dataset using PyTorch and Hugging Face, evaluating abstractive text generation quality with ROUGE metrics.
+- **High-Performance Inference API:** Engineered a RESTful backend with FastAPI and Pydantic, utilizing a singleton pattern to load model weights into memory once for low-latency, real-time text generation.
+- **Full-Stack Integration:** Developed a responsive web interface using HTML, CSS, and JavaScript to interact seamlessly with the summarization endpoint, featuring real-time input validation and error handling.
+- **Tech:** `Python`, `PyTorch`, `Hugging Face`, `FastAPI`, `NLP`
+
 ### 📄 [ResumeLens: AI Resume & Job Match Analyzer](https://github.com/SilverSword98/resumelens)
 *A full-stack AI platform that analyzes resumes against job descriptions using deterministic scoring and Gemini 1.5 Flash.*
 - **AI/NLP Pipeline:** Integrated Google Gemini using strict structured JSON schemas to extract resume evidence and prevent AI hallucinations or fabricated metrics.
