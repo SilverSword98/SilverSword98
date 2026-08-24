@@ -105,12 +105,12 @@ I am an AI/ML Engineer with hands-on experience building end-to-end machine lear
 - **Evaluation:** Achieved a Silhouette Score of 0.48 using the Elbow Method, successfully identifying 4 distinct customer personas to drive personalized marketing campaigns.
 - **Tech:** `Python`, `K-Means`, `Scikit-Learn`, `Data Analytics`
 
-### 🏛️ [DigiSahayak: AI-Powered Government Scheme Platform](https://github.com/SilverSword98/DigiSahayak)
-*An AI-driven web platform developed during EY Techathon 5.0 to simplify access to government welfare schemes.*
-- **Backend Development:** Built filtering and data-processing workflows to match users with relevant schemes based on demographic and income criteria.
-- **Logic Design:** Designed scalable rule-based eligibility logic and integrated structured scheme datasets for automated recommendation generation.
-- **Achievement:** Collaborated in a cross-functional team to prototype and present the solution, qualifying beyond the initial evaluation round in EY Techathon 5.0.
-- **Tech:** `Python`, `Flask`, `Pandas`, `API Development`
+### 🏛️ [DigiSahayak: Civic-Tech Government Scheme Discovery Platform](https://github.com/SilverSword98/DigiSahayak)
+*A modular web application originally conceptualized for EY Techathon 5.0, rebuilt to simplify citizen access to welfare schemes using transparent, rule-based logic.*
+- **Explainable Eligibility Engine:** Engineered a deterministic matching algorithm in Python that evaluates demographic and financial data against structured datasets, generating transparent "why-you-match" explanations rather than black-box recommendations.
+- **Modular Backend Architecture:** Developed a scalable Flask application utilizing Pandas for safe data ingestion, SQLite for feedback tracking, and a service-oriented design to separate routing from core business logic.
+- **Civic-Tech Accessibility:** Implemented dynamic offline PDF generation using `fpdf2` to support rural users without consistent internet, alongside an optional Gemini LLM integration for natural language scheme discovery.
+- **Tech:** `Python`, `Flask`, `Pandas`, `fpdf2`, `SQLite`
 
 <br/>
 <br/>
