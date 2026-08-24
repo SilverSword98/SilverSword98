@@ -105,7 +105,7 @@ I am an AI/ML Engineer with hands-on experience building end-to-end machine lear
 - **Evaluation:** Achieved a Silhouette Score of 0.48 using the Elbow Method, successfully identifying 4 distinct customer personas to drive personalized marketing campaigns.
 - **Tech:** `Python`, `K-Means`, `Scikit-Learn`, `Data Analytics`
 
-### 🏛️ [DigiSahayak: Civic-Tech Government Scheme Discovery Platform](https://github.com/SilverSword98/DigiSahayak)
+### 🏛️ [DigiSahayak: Civic-Tech Government Scheme Discovery Platform](https://github.com/SilverSword98/digi_sahayak)
 *A modular web application originally conceptualized for EY Techathon 5.0, rebuilt to simplify citizen access to welfare schemes using transparent, rule-based logic.*
 - **Explainable Eligibility Engine:** Engineered a deterministic matching algorithm in Python that evaluates demographic and financial data against structured datasets, generating transparent "why-you-match" explanations rather than black-box recommendations.
 - **Modular Backend Architecture:** Developed a scalable Flask application utilizing Pandas for safe data ingestion, SQLite for feedback tracking, and a service-oriented design to separate routing from core business logic.
